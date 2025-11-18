@@ -1,0 +1,13 @@
+Package: m6APrediction
+Type: Package
+Title: Prediction of m6A Methylation Using Random Forest
+Version: 1.0.0
+Authors@R: person("Yuechen", "Lyu", role = c("aut", "cre"), email = "yuechen.lyu23@student.xjtlu.edu.cn")
+Description: This package provides functions to predict m6A RNA methylation sites using a pre-trained Random Forest model. It includes tools for encoding DNA sequences and predicting m6A probabilities for single or multiple sequences.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports:
+    randomForest
+Depends: R (>= 3.5.0)
+RoxygenNote: 7.3.3
